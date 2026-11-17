@@ -80,7 +80,7 @@ Workflow      Git/GitHub · Figma · Firebase · Node.js · REST API Integration
 | **Ghetto Pigeon Website** | Vercel redeployment. | 🌐 [Live](https://ghettopigeon.com) |
 | **Pigeon Puffs** | Web3 game-portal platform. | 🌐 [Live](https://puffs.ghettopigeon.com) |
 | **Ghetto Warzones** | Web3 platform. | 🌐 [Live](https://warzones.ghettopigeon.com) |
-| **Crazy Embryo Club** | Web3 gamified community platform, with custom animations and a smart collection lookup. | 🌐 [Live](https://crazy-embryo-club-alpha.vercel.app) |
+| **Crazy Embryo Club** | Web3 gamified community platform, with custom animations and a smart collection lookup. [(Demo)](https://vimeo.com/1106921892/f8c5180392) | 🌐 [Live](https://crazy-embryo-club-alpha.vercel.app) |
 | **ChainBois** | NFT project website. Front-end team lead. [(Demo)](https://vimeo.com/1172014093/9dae14aa71) | 🔒 Private |
 | **ChainBois Token Page** | Token page. Front-end team lead. | 🔒 Private |
 
