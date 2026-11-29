@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="80.26"
+          width="80.3"
           height="8"
           fill="#f1e05a"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="80.26"
+          x="80.3"
           y="0"
-          width="68.52"
+          width="68.5"
           height="8"
           fill="#858585"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="148.78"
+          x="148.8"
           y="0"
-          width="33.47"
+          width="33.46"
           height="8"
           fill="#0000fb"
         />
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="182.25"
+          x="182.26000000000002"
           y="0"
-          width="31.54"
+          width="31.53"
           height="8"
           fill="#843179"
         />
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="213.79"
+          x="213.79000000000002"
           y="0"
-          width="21.5"
+          width="21.49"
           height="8"
           fill="#185619"
         />
@@ -186,7 +186,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="235.29"
+          x="235.28000000000003"
           y="0"
           width="14.72"
           height="8"
@@ -199,14 +199,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 32.11%
+        JavaScript 32.12%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        SMT 27.41%
+        SMT 27.40%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
