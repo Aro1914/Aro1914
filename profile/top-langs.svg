@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="80.3"
+          width="80.32"
           height="8"
           fill="#f1e05a"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="80.3"
+          x="80.32"
           y="0"
-          width="68.5"
+          width="68.49"
           height="8"
           fill="#858585"
         />
@@ -156,7 +156,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="148.8"
+          x="148.81"
           y="0"
           width="33.46"
           height="8"
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="182.26000000000002"
+          x="182.27"
           y="0"
-          width="31.53"
+          width="31.52"
           height="8"
           fill="#843179"
         />
@@ -188,7 +188,7 @@
           data-testid="lang-progress"
           x="235.28000000000003"
           y="0"
-          width="14.72"
+          width="14.73"
           height="8"
           fill="#663399"
         />
@@ -199,21 +199,21 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 32.12%
+        JavaScript 32.13%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        SMT 27.40%
+        SMT 27.39%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#0000fb" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Raku 13.39%
+        Raku 13.38%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
@@ -227,7 +227,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#185619" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        LLVM 8.60%
+        LLVM 8.59%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
