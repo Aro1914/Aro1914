@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Emmanuel Agbavwe&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 62, Total Commits  (last year) : 1155, Total PRs: 192, Total Issues: 7, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 62, Total Commits  (last year) : 1155, Total PRs: 194, Total Issues: 7, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 65.42775125400117;
+        stroke-dashoffset: 65.30777274849329;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >192</text>
+      >194</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
