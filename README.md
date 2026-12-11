@@ -8,7 +8,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/emmanuel-o-agbavwe)
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmagbavwe@gmail.com)
-<!-- Add a Portfolio badge here once your portfolio site is live: -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-View-7AA2F7?style=for-the-badge)](https://aro1914.vercel.app)
 
 <br />
