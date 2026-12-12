@@ -177,3 +177,5 @@ Open to remote front-end roles, or onsite roles in Nigeria, and to Web3 collabor
 *Fun fact: I'm not a fan of enclosing curly braces.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7aa2f7,50:3b4261,100:1a1b27&section=footer" alt="" width="100%" />
+
+[![Aro1914's GitHub stats](https://gitshine.com/card/Aro1914)](https://gitshine.com/stats/Aro1914)
